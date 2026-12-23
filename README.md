@@ -1,22 +1,59 @@
-# Dhruv Lavingiya — Multi-page AWS Cloud Portfolio
+# AWS Serverless Resume & Visitor Counter
 
-## Pages
-- `index.html` — Home / introduction
-- `about.html` — education, background and goals
-- `skills.html` — AWS Cloud, Linux, programming, academic foundations and DevOps roadmap
-- `projects.html` — ShopSphere and this serverless portfolio project
-- `contact.html` — email, GitHub and LinkedIn
+A personal portfolio website hosted on AWS with a serverless visitor counter.
 
-## Assets and shared files
-- `assets/profile.webp` — supplied profile photo
-- `style.css` — shared responsive styling and visual effects
-- `script.js` — mobile navigation, rotating hero label and future visitor-counter integration
+## Live Website
+https://d35lv3d7i1r6g2.cloudfront.net
 
-## Preview locally
-Extract the ZIP and open `index.html` in your browser. All pages link to each other using relative file paths.
+## Project Overview
+This project demonstrates how to build and deploy a serverless portfolio website using AWS services. The website is hosted on Amazon S3 and delivered securely through Amazon CloudFront. A visitor counter tracks website visits using AWS Lambda, API Gateway, and DynamoDB.
 
-## AWS deployment
-Upload all five HTML files, `style.css`, `script.js`, and the `assets/` folder to the S3 bucket, preserving this folder structure. Set the S3 website index document to `index.html`. The visitor counter is not yet connected; after deploying Lambda and API Gateway, set `API_URL` in `script.js` and upload the updated file.
+## AWS Services Used
+- **Amazon S3:** Stores and hosts portfolio website files.
+- **Amazon CloudFront:** Provides global content delivery and HTTPS.
+- **Origin Access Control (OAC):** Secures access between CloudFront and S3.
+- **Amazon API Gateway:** Provides the visitor counter API endpoint.
+- **AWS Lambda:** Runs Python code to update the visitor count.
+- **Amazon DynamoDB:** Stores the visitor count.
 
-## Notes
-Verify the name spelling and all personal/project details before publishing. The skill labels describe learning areas, not measured proficiency or certifications. Do not put AWS secret keys in browser-side JavaScript.
+## Architecture
+
+Visitor → CloudFront → S3 (Portfolio Website)
+
+Visitor Counter:
+Website → API Gateway → Lambda → DynamoDB
+
+## Project Features
+- Personal portfolio website
+- Responsive website design
+- HTTPS through CloudFront
+- Serverless visitor counter
+- DynamoDB-based visitor tracking
+- Secure S3 access using OAC
+
+## Repository Structure
+- `index.html` – Homepage
+- `about.html` – About page
+- `projects.html` – Projects page
+- `skills.html` – Skills page
+- `contact.html` – Contact page
+- `style.css` – Website styling
+- `script.js` – Frontend JavaScript
+- `assets/` – Images and other website assets
+- `lambda/lambda_function.py` – Python Lambda function
+
+## What I Learned
+- Static website hosting using Amazon S3
+- CloudFront distribution and HTTPS configuration
+- Securing S3 with Origin Access Control
+- Building serverless applications using Lambda
+- Creating APIs with API Gateway
+- Storing and updating data in DynamoDB
+- Integrating frontend JavaScript with AWS services
+
+## Developer
+**Dhruv Lavingiya**
+
+- GitHub: https://github.com/dhruvlavingiya0202-lang
+- LinkedIn: https://www.linkedin.com/in/dhruv-soni-2b5743246/
+
