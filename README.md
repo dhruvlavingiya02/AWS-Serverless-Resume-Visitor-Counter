@@ -57,3 +57,6 @@ Website → API Gateway → Lambda → DynamoDB
 - GitHub: https://github.com/dhruvlavingiya0202-lang
 - LinkedIn: https://www.linkedin.com/in/dhruv-soni-2b5743246/
 
+Status: AWS deployment temporarily inactive.
+The source code and deployment instructions are available in this repository.
+
